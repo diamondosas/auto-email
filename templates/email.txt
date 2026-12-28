@@ -1,0 +1,7 @@
+Hi {{if .Name}}{{.Name}}{{else}}there{{end}},
+
+This is a sample message sent to {{.Email}}.
+{{with index .Vars "company"}}Organization: {{.}}
+{{end}}
+Best regards,
+Auto-Email
